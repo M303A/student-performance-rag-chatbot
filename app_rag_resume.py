@@ -42,7 +42,7 @@ rag_chain = (
     | llm
 )
 
-print("📊 Student Performance RAG Chatbot (Resume Version)")
+print("📊 Student Performance RAG Chatbot ")
 print("Type 'exit' to quit\n")
 
 while True:
@@ -52,3 +52,4 @@ while True:
 
     response = rag_chain.invoke(query)
     print("Bot:", response)
+
