@@ -1,0 +1,17 @@
+This project analyzes factors affecting student academic performance
+and predicts student scores using machine learning.
+
+The dataset includes features such as study hours, attendance,
+class participation, and exam scores.
+
+Exploratory data analysis showed that attendance had a stronger
+impact on performance than study hours.
+
+Multiple regression models were trained, including Linear Regression,
+Decision Tree, Random Forest, and Gradient Boosting.
+
+Gradient Boosting achieved the best performance with RMSE of 8.23
+and MAE of 6.12.
+
+Feature importance analysis highlighted attendance and consistency
+as key drivers of academic success.
